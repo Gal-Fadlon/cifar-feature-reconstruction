@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="362" viewBox="0 0 860 362" role="img" aria-labelledby="title desc"><title id="title">Pooling records where the maxima occurred</title><desc id="desc">Two convolutional stages with indexed max-pooling, a dense classification head and a matching unpool decoder.</desc>
+<rect x="0" y="0" width="860" height="362" rx="0" fill="#fafaf6" stroke="none"/>
+<path d="M26,68 L834,68" fill="none" stroke="#c6d4d2" stroke-width="1.6" stroke-dasharray="none"/>
+<text x="26" y="45" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="650" fill="#172d35" text-anchor="start">Pooling records where the maxima occurred</text>
+<rect x="30" y="100" width="157" height="62" rx="7" fill="#dceee6" stroke="none"/>
+<text x="108.5" y="130.0" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="650" fill="#08685f" text-anchor="middle">RGB input</text>
+<text x="108.5" y="150.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#46616a" text-anchor="middle">3 × 32 × 32</text>
+<rect x="247" y="100" width="157" height="62" rx="7" fill="#dceee6" stroke="none"/>
+<text x="325.5" y="130.0" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="650" fill="#08685f" text-anchor="middle">Pool 1</text>
+<text x="325.5" y="150.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#46616a" text-anchor="middle">6 × 14 × 14</text>
+<rect x="457" y="100" width="157" height="62" rx="7" fill="#dceee6" stroke="none"/>
+<text x="535.5" y="130.0" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="650" fill="#08685f" text-anchor="middle">Pool 2</text>
+<text x="535.5" y="150.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#46616a" text-anchor="middle">16 × 5 × 5</text>
+<rect x="670" y="100" width="157" height="62" rx="7" fill="#e1ebf7" stroke="none"/>
+<text x="748.5" y="130.0" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="650" fill="#28558a" text-anchor="middle">Dense head</text>
+<text x="748.5" y="150.0" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#46616a" text-anchor="middle">400 → 120 → 84 → 10</text>
+<polyline points="187.00,131.00 244.00,131.00" fill="none" stroke="#08685f" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<polygon points="244.00,131.00 236.00,127.00 236.00,135.00" fill="#08685f"/>
+<polyline points="404.00,131.00 454.00,131.00" fill="none" stroke="#08685f" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<polygon points="454.00,131.00 446.00,127.00 446.00,135.00" fill="#08685f"/>
+<polyline points="614.00,131.00 667.00,131.00" fill="none" stroke="#08685f" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<polygon points="667.00,131.00 659.00,127.00 659.00,135.00" fill="#08685f"/>
+<rect x="457" y="234" width="157" height="65" rx="7" fill="#fae7d9" stroke="none"/>
+<text x="535.5" y="265.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="650" fill="#a84025" text-anchor="middle">Unpool 2</text>
+<text x="535.5" y="285.5" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#46616a" text-anchor="middle">16 × 10 × 10</text>
+<rect x="247" y="234" width="157" height="65" rx="7" fill="#fae7d9" stroke="none"/>
+<text x="325.5" y="265.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="650" fill="#a84025" text-anchor="middle">Unpool 1</text>
+<text x="325.5" y="285.5" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#46616a" text-anchor="middle">6 × 28 × 28</text>
+<rect x="30" y="234" width="157" height="65" rx="7" fill="#fae7d9" stroke="none"/>
+<text x="108.5" y="265.5" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="650" fill="#a84025" text-anchor="middle">RGB estimate</text>
+<text x="108.5" y="285.5" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="400" fill="#46616a" text-anchor="middle">3 × 32 × 32</text>
+<polyline points="509.00,162.00 509.00,231.00" fill="none" stroke="#08685f" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<polygon points="509.00,231.00 513.00,223.00 505.00,223.00" fill="#08685f"/>
+<polyline points="563.00,162.00 563.00,231.00" fill="none" stroke="#a84025" stroke-width="2" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<polygon points="563.00,231.00 567.00,223.00 559.00,223.00" fill="#a84025"/>
+<polyline points="322.00,162.00 322.00,231.00" fill="none" stroke="#a84025" stroke-width="2" stroke-linejoin="round" stroke-dasharray="4 3"/>
+<polygon points="322.00,231.00 326.00,223.00 318.00,223.00" fill="#a84025"/>
+<polyline points="457.00,267.00 407.00,267.00" fill="none" stroke="#a84025" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<polygon points="407.00,267.00 415.00,271.00 415.00,263.00" fill="#a84025"/>
+<polyline points="247.00,267.00 190.00,267.00" fill="none" stroke="#a84025" stroke-width="2" stroke-linejoin="round" stroke-dasharray="none"/>
+<polygon points="190.00,267.00 198.00,271.00 198.00,263.00" fill="#a84025"/>
+<text x="750" y="200" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="600" fill="#28558a" text-anchor="middle">Class logits</text>
+<path d="M655,227 L680,227" fill="none" stroke="#a84025" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="687" y="232" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#a84025" text-anchor="start">pool indices</text>
+<path d="M655,253 L680,253" fill="none" stroke="#08685f" stroke-width="2" stroke-dasharray="none"/>
+<text x="687" y="258" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="400" fill="#08685f" text-anchor="start">activations</text>
+<text x="28" y="333" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#46616a" text-anchor="start">Encoder · 5 × 5 convolutions and pooling</text>
+<text x="458" y="333" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#46616a" text-anchor="start">Decoder · unpool and transposed convolution</text>
+</svg>
